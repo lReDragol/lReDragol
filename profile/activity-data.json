@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T09:52:02Z",
+  "generated_at": "2026-11-30T11:06:22Z",
   "username": "lReDragol",
   "title": "lReDragol (Drago)",
   "joined_text": "Joined GitHub 3 years ago",
   "timezone": "UTC+03:00",
   "period": {
-    "start": "2025-11-30",
-    "end": "2026-11-29",
+    "start": "2025-12-01",
+    "end": "2026-11-30",
     "days": 365
   },
   "scope": {
@@ -20,15 +20,6 @@
     "private": 21
   },
   "days": [
-    {
-      "date": "2025-11-30",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0,
-      "changed": 0,
-      "merges": 0,
-      "repositories": []
-    },
     {
       "date": "2025-12-01",
       "commits": 0,
@@ -7048,6 +7039,15 @@
     },
     {
       "date": "2026-11-29",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "changed": 0,
+      "merges": 0,
+      "repositories": []
+    },
+    {
+      "date": "2026-11-30",
       "commits": 0,
       "additions": 0,
       "deletions": 0,

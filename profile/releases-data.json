@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T09:57:14Z",
+  "generated_at": "2026-11-30T11:12:25Z",
   "username": "lReDragol",
   "scope": "Published releases and public release assets only",
   "totals": {
-    "downloads": 1713,
+    "downloads": 1716,
     "releases": 38,
     "assets": 89,
     "repositories": 10,
@@ -23,7 +23,7 @@
     {
       "name": "Cheat-ShellShock-Live",
       "url": "https://github.com/lReDragol/Cheat-ShellShock-Live",
-      "downloads": 96,
+      "downloads": 97,
       "releases": 1,
       "assets": 1,
       "latest_release": "v1",
@@ -32,7 +32,7 @@
     {
       "name": "ESCgram",
       "url": "https://github.com/lReDragol/ESCgram",
-      "downloads": 80,
+      "downloads": 81,
       "releases": 17,
       "assets": 50,
       "latest_release": "v0.2.13",
@@ -50,7 +50,7 @@
     {
       "name": "Icon-Creator",
       "url": "https://github.com/lReDragol/Icon-Creator",
-      "downloads": 10,
+      "downloads": 11,
       "releases": 2,
       "assets": 2,
       "latest_release": "Icons",
@@ -152,7 +152,7 @@
       "repository": "Cheat-ShellShock-Live",
       "release": "v1",
       "name": "main.exe",
-      "downloads": 96,
+      "downloads": 97,
       "size": 25850914,
       "updated_at": "2025-02-12T17:07:39Z",
       "url": "https://github.com/lReDragol/Cheat-ShellShock-Live/releases/download/v1/main.exe"
@@ -203,6 +203,15 @@
       "url": "https://github.com/lReDragol/icarus-save-editor/releases/download/v2026.03.24/icarus_save_editor.exe"
     },
     {
+      "repository": "Icon-Creator",
+      "release": "Icons",
+      "name": "Icons.zip",
+      "downloads": 7,
+      "size": 6743770,
+      "updated_at": "2025-03-06T14:16:22Z",
+      "url": "https://github.com/lReDragol/Icon-Creator/releases/download/Icons/Icons.zip"
+    },
+    {
       "repository": "piano-bot",
       "release": "v1.0.0",
       "name": "PianoBot.exe",
@@ -221,15 +230,6 @@
       "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.2.9/ESCgram-portable.zip"
     },
     {
-      "repository": "Icon-Creator",
-      "release": "Icons",
-      "name": "Icons.zip",
-      "downloads": 6,
-      "size": 6743770,
-      "updated_at": "2025-03-06T14:16:22Z",
-      "url": "https://github.com/lReDragol/Icon-Creator/releases/download/Icons/Icons.zip"
-    },
-    {
       "repository": "OnceHuman_Tools",
       "release": "v4.0.0",
       "name": "BotFishPortable_V4.exe",
@@ -246,6 +246,15 @@
       "size": 70842547,
       "updated_at": "2026-03-07T01:00:19Z",
       "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.2.6/ESCgram-Setup.exe"
+    },
+    {
+      "repository": "ESCgram",
+      "release": "v0.2.9",
+      "name": "ESCgram-linux.tar.gz",
+      "downloads": 4,
+      "size": 143422327,
+      "updated_at": "2026-03-09T00:28:14Z",
+      "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.2.9/ESCgram-linux.tar.gz"
     },
     {
       "repository": "ESCgram",
@@ -282,15 +291,6 @@
       "size": 27460020,
       "updated_at": "2026-03-17T05:09:16Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v4.5/OnceHumanCalcPortable_V2.5.exe"
-    },
-    {
-      "repository": "ESCgram",
-      "release": "v0.2.9",
-      "name": "ESCgram-linux.tar.gz",
-      "downloads": 3,
-      "size": 143422327,
-      "updated_at": "2026-03-09T00:28:14Z",
-      "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.2.9/ESCgram-linux.tar.gz"
     },
     {
       "repository": "ESCgram",
@@ -1245,6 +1245,10 @@
     {
       "date": "2026-11-29",
       "downloads": 1713
+    },
+    {
+      "date": "2026-11-30",
+      "downloads": 1716
     }
   ]
 }
