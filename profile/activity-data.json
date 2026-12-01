@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T11:06:22Z",
+  "generated_at": "2026-12-01T18:41:05Z",
   "username": "lReDragol",
   "title": "lReDragol (Drago)",
   "joined_text": "Joined GitHub 3 years ago",
   "timezone": "UTC+03:00",
   "period": {
-    "start": "2025-12-01",
-    "end": "2026-11-30",
+    "start": "2025-12-02",
+    "end": "2026-12-01",
     "days": 365
   },
   "scope": {
@@ -20,15 +20,6 @@
     "private": 21
   },
   "days": [
-    {
-      "date": "2025-12-01",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0,
-      "changed": 0,
-      "merges": 0,
-      "repositories": []
-    },
     {
       "date": "2025-12-02",
       "commits": 0,
@@ -6326,9 +6317,9 @@
     {
       "date": "2026-11-09",
       "commits": 5,
-      "additions": 1187,
-      "deletions": 1297668,
-      "changed": 1298855,
+      "additions": 1153,
+      "deletions": 109629,
+      "changed": 110782,
       "merges": 0,
       "repositories": [
         {
@@ -6337,9 +6328,9 @@
           "url": null,
           "private": true,
           "commits": 5,
-          "additions": 1187,
-          "deletions": 1297668,
-          "changed": 1298855,
+          "additions": 1153,
+          "deletions": 109629,
+          "changed": 110782,
           "merges": 0
         }
       ]
@@ -7054,6 +7045,38 @@
       "changed": 0,
       "merges": 0,
       "repositories": []
+    },
+    {
+      "date": "2026-12-01",
+      "commits": 3,
+      "additions": 1462,
+      "deletions": 83,
+      "changed": 1545,
+      "merges": 0,
+      "repositories": [
+        {
+          "id": "private-29407653",
+          "name": "Private repository 29407653",
+          "url": null,
+          "private": true,
+          "commits": 2,
+          "additions": 1426,
+          "deletions": 73,
+          "changed": 1499,
+          "merges": 0
+        },
+        {
+          "id": "private-ae40539e",
+          "name": "Private repository AE40539E",
+          "url": null,
+          "private": true,
+          "commits": 1,
+          "additions": 36,
+          "deletions": 10,
+          "changed": 46,
+          "merges": 0
+        }
+      ]
     }
   ]
 }

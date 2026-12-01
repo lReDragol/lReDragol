@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T11:12:54Z",
+  "generated_at": "2026-12-01T18:49:24Z",
   "username": "lReDragol",
   "repository_count": 44,
-  "total_bytes": 474768568,
+  "total_bytes": 474891968,
   "languages": [
     {
       "name": "HTML",
-      "bytes": 428076409,
-      "percent": 90.17,
+      "bytes": 428077688,
+      "percent": 90.14,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 33647117,
-      "percent": 7.09,
+      "bytes": 33757412,
+      "percent": 7.11,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "bytes": 8229929,
-      "percent": 1.73,
+      "bytes": 8241755,
+      "percent": 1.74,
       "color": "#f1e05a"
     },
     {
