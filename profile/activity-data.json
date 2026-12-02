@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T18:41:05Z",
+  "generated_at": "2026-12-02T23:53:48Z",
   "username": "lReDragol",
   "title": "lReDragol (Drago)",
   "joined_text": "Joined GitHub 3 years ago",
   "timezone": "UTC+03:00",
   "period": {
-    "start": "2025-12-02",
-    "end": "2026-12-01",
+    "start": "2025-12-04",
+    "end": "2026-12-03",
     "days": 365
   },
   "scope": {
@@ -17,27 +17,9 @@
   },
   "repository_counts": {
     "public": 28,
-    "private": 21
+    "private": 22
   },
   "days": [
-    {
-      "date": "2025-12-02",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0,
-      "changed": 0,
-      "merges": 0,
-      "repositories": []
-    },
-    {
-      "date": "2025-12-03",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0,
-      "changed": 0,
-      "merges": 0,
-      "repositories": []
-    },
     {
       "date": "2025-12-04",
       "commits": 0,
@@ -6317,9 +6299,9 @@
     {
       "date": "2026-11-09",
       "commits": 5,
-      "additions": 1153,
-      "deletions": 109629,
-      "changed": 110782,
+      "additions": 1187,
+      "deletions": 1297668,
+      "changed": 1298855,
       "merges": 0,
       "repositories": [
         {
@@ -6328,9 +6310,9 @@
           "url": null,
           "private": true,
           "commits": 5,
-          "additions": 1153,
-          "deletions": 109629,
-          "changed": 110782,
+          "additions": 1187,
+          "deletions": 1297668,
+          "changed": 1298855,
           "merges": 0
         }
       ]
@@ -7077,6 +7059,47 @@
           "merges": 0
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "commits": 3,
+      "additions": 20246,
+      "deletions": 943,
+      "changed": 21189,
+      "merges": 0,
+      "repositories": [
+        {
+          "id": "private-1d7ddf64",
+          "name": "Private repository 1D7DDF64",
+          "url": null,
+          "private": true,
+          "commits": 2,
+          "additions": 19045,
+          "deletions": 92,
+          "changed": 19137,
+          "merges": 0
+        },
+        {
+          "id": "private-29407653",
+          "name": "Private repository 29407653",
+          "url": null,
+          "private": true,
+          "commits": 1,
+          "additions": 1201,
+          "deletions": 851,
+          "changed": 2052,
+          "merges": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "changed": 0,
+      "merges": 0,
+      "repositories": []
     }
   ]
 }

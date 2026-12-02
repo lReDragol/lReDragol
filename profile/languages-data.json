@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T18:49:24Z",
+  "generated_at": "2026-12-02T23:59:56Z",
   "username": "lReDragol",
-  "repository_count": 44,
-  "total_bytes": 474891968,
+  "repository_count": 45,
+  "total_bytes": 475458971,
   "languages": [
     {
       "name": "HTML",
-      "bytes": 428077688,
-      "percent": 90.14,
+      "bytes": 428078049,
+      "percent": 90.03,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 33757412,
-      "percent": 7.11,
+      "bytes": 33906614,
+      "percent": 7.13,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "bytes": 8241755,
+      "bytes": 8260717,
       "percent": 1.74,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 1705911,
+      "bytes": 1707683,
       "percent": 0.36,
       "color": "#178600"
     },
@@ -37,8 +37,8 @@
     },
     {
       "name": "C++",
-      "bytes": 711635,
-      "percent": 0.15,
+      "bytes": 1087417,
+      "percent": 0.23,
       "color": "#f34b7d"
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 80924,
+      "bytes": 93123,
       "percent": 0.02,
       "color": "#012456"
     },
@@ -88,6 +88,12 @@
       "bytes": 11653,
       "percent": 0.0,
       "color": "#8b949e"
+    },
+    {
+      "name": "C",
+      "bytes": 9455,
+      "percent": 0.0,
+      "color": "#555555"
     },
     {
       "name": "CMake",
@@ -124,12 +130,6 @@
       "bytes": 1858,
       "percent": 0.0,
       "color": "#8b949e"
-    },
-    {
-      "name": "C",
-      "bytes": 730,
-      "percent": 0.0,
-      "color": "#555555"
     },
     {
       "name": "Makefile",
