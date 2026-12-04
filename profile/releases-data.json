@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:59:22Z",
+  "generated_at": "2026-12-04T02:59:24Z",
   "username": "lReDragol",
   "scope": "Published releases and public release assets only",
   "totals": {
-    "downloads": 1716,
+    "downloads": 1724,
     "releases": 38,
     "assets": 89,
     "repositories": 10,
@@ -14,7 +14,7 @@
     {
       "name": "OnceHuman_Tools",
       "url": "https://github.com/lReDragol/OnceHuman_Tools",
-      "downloads": 1479,
+      "downloads": 1485,
       "releases": 8,
       "assets": 17,
       "latest_release": "v4.6",
@@ -41,7 +41,7 @@
     {
       "name": "icarus-save-editor",
       "url": "https://github.com/lReDragol/icarus-save-editor",
-      "downloads": 29,
+      "downloads": 31,
       "releases": 2,
       "assets": 2,
       "latest_release": "v2026.03.24",
@@ -107,7 +107,7 @@
       "repository": "OnceHuman_Tools",
       "release": "v0.3",
       "name": "v0.3.Once.Human.Photo.Changer.exe",
-      "downloads": 722,
+      "downloads": 724,
       "size": 67888159,
       "updated_at": "2024-08-26T23:27:46Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v0.3/v0.3.Once.Human.Photo.Changer.exe"
@@ -161,7 +161,7 @@
       "repository": "OnceHuman_Tools",
       "release": "v4.6",
       "name": "OnceHumanTools_V4.6.exe",
-      "downloads": 53,
+      "downloads": 55,
       "size": 126086601,
       "updated_at": "2026-03-18T20:10:58Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v4.6/OnceHumanTools_V4.6.exe"
@@ -188,7 +188,7 @@
       "repository": "OnceHuman_Tools",
       "release": "v4.6",
       "name": "OnceHumanCalcPortable_V2.8.exe",
-      "downloads": 30,
+      "downloads": 32,
       "size": 29883040,
       "updated_at": "2026-03-19T11:54:19Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v4.6/OnceHumanCalcPortable_V2.8.exe"
@@ -197,7 +197,7 @@
       "repository": "icarus-save-editor",
       "release": "v2026.03.24",
       "name": "icarus_save_editor.exe",
-      "downloads": 29,
+      "downloads": 30,
       "size": 49115416,
       "updated_at": "2026-03-24T19:03:00Z",
       "url": "https://github.com/lReDragol/icarus-save-editor/releases/download/v2026.03.24/icarus_save_editor.exe"
@@ -743,6 +743,15 @@
       "url": "https://github.com/lReDragol/grass_auto/releases/download/%23FIX/auto_grass.exe"
     },
     {
+      "repository": "icarus-save-editor",
+      "release": "v2026.03.23",
+      "name": "icarus_save_editor.exe",
+      "downloads": 1,
+      "size": 49111056,
+      "updated_at": "2026-03-23T16:20:26Z",
+      "url": "https://github.com/lReDragol/icarus-save-editor/releases/download/v2026.03.23/icarus_save_editor.exe"
+    },
+    {
       "repository": "thaumometer-storage-scan",
       "release": "v1.1.0",
       "name": "thaumic-storage-scan-1.10.2-forge-1.1.0.jar",
@@ -786,15 +795,6 @@
       "size": 15545,
       "updated_at": "2026-11-22T22:41:34Z",
       "url": "https://github.com/lReDragol/thaumometer-storage-scan/releases/download/v1.1.0/thaumic-storage-scan-1.8.9-forge-1.1.0.jar"
-    },
-    {
-      "repository": "icarus-save-editor",
-      "release": "v2026.03.23",
-      "name": "icarus_save_editor.exe",
-      "downloads": 0,
-      "size": 49111056,
-      "updated_at": "2026-03-23T16:20:26Z",
-      "url": "https://github.com/lReDragol/icarus-save-editor/releases/download/v2026.03.23/icarus_save_editor.exe"
     },
     {
       "repository": "OnceHuman_Tools",
@@ -1257,6 +1257,10 @@
     {
       "date": "2026-12-03",
       "downloads": 1716
+    },
+    {
+      "date": "2026-12-04",
+      "downloads": 1724
     }
   ]
 }
