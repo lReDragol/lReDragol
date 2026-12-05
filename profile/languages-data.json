@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T03:00:07Z",
+  "generated_at": "2026-12-05T10:19:16Z",
   "username": "lReDragol",
   "repository_count": 45,
-  "total_bytes": 475563018,
+  "total_bytes": 475722116,
   "languages": [
     {
       "name": "HTML",
       "bytes": 428078049,
-      "percent": 90.01,
+      "percent": 89.98,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 33943050,
-      "percent": 7.14,
+      "bytes": 34011291,
+      "percent": 7.15,
       "color": "#3572A5"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "C#",
-      "bytes": 1707683,
+      "bytes": 1707892,
       "percent": 0.36,
       "color": "#178600"
     },
@@ -37,8 +37,8 @@
     },
     {
       "name": "C++",
-      "bytes": 1151571,
-      "percent": 0.24,
+      "bytes": 1239841,
+      "percent": 0.26,
       "color": "#f34b7d"
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 95135,
+      "bytes": 95207,
       "percent": 0.02,
       "color": "#012456"
     },
@@ -84,16 +84,16 @@
       "color": "#8b949e"
     },
     {
+      "name": "C",
+      "bytes": 13206,
+      "percent": 0.0,
+      "color": "#555555"
+    },
+    {
       "name": "Batchfile",
       "bytes": 11653,
       "percent": 0.0,
       "color": "#8b949e"
-    },
-    {
-      "name": "C",
-      "bytes": 10900,
-      "percent": 0.0,
-      "color": "#555555"
     },
     {
       "name": "CMake",

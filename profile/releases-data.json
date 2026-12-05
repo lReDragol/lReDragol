@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:59:24Z",
+  "generated_at": "2026-12-05T10:18:52Z",
   "username": "lReDragol",
   "scope": "Published releases and public release assets only",
   "totals": {
-    "downloads": 1724,
+    "downloads": 1726,
     "releases": 38,
     "assets": 89,
     "repositories": 10,
@@ -41,7 +41,7 @@
     {
       "name": "icarus-save-editor",
       "url": "https://github.com/lReDragol/icarus-save-editor",
-      "downloads": 31,
+      "downloads": 32,
       "releases": 2,
       "assets": 2,
       "latest_release": "v2026.03.24",
@@ -50,7 +50,7 @@
     {
       "name": "Icon-Creator",
       "url": "https://github.com/lReDragol/Icon-Creator",
-      "downloads": 11,
+      "downloads": 12,
       "releases": 2,
       "assets": 2,
       "latest_release": "Icons",
@@ -197,7 +197,7 @@
       "repository": "icarus-save-editor",
       "release": "v2026.03.24",
       "name": "icarus_save_editor.exe",
-      "downloads": 30,
+      "downloads": 31,
       "size": 49115416,
       "updated_at": "2026-03-24T19:03:00Z",
       "url": "https://github.com/lReDragol/icarus-save-editor/releases/download/v2026.03.24/icarus_save_editor.exe"
@@ -248,6 +248,15 @@
       "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.2.6/ESCgram-Setup.exe"
     },
     {
+      "repository": "Icon-Creator",
+      "release": "v1",
+      "name": "main.exe",
+      "downloads": 5,
+      "size": 66186269,
+      "updated_at": "2025-02-27T18:16:01Z",
+      "url": "https://github.com/lReDragol/Icon-Creator/releases/download/v1/main.exe"
+    },
+    {
       "repository": "ESCgram",
       "release": "v0.2.9",
       "name": "ESCgram-linux.tar.gz",
@@ -273,15 +282,6 @@
       "size": 68713239,
       "updated_at": "2026-03-02T05:25:32Z",
       "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.1.8/ESCgram-Setup.exe"
-    },
-    {
-      "repository": "Icon-Creator",
-      "release": "v1",
-      "name": "main.exe",
-      "downloads": 4,
-      "size": 66186269,
-      "updated_at": "2025-02-27T18:16:01Z",
-      "url": "https://github.com/lReDragol/Icon-Creator/releases/download/v1/main.exe"
     },
     {
       "repository": "OnceHuman_Tools",
@@ -1261,6 +1261,10 @@
     {
       "date": "2026-12-04",
       "downloads": 1724
+    },
+    {
+      "date": "2026-12-05",
+      "downloads": 1726
     }
   ]
 }
