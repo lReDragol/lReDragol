@@ -1,45 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T10:19:16Z",
+  "generated_at": "2026-12-06T10:00:23Z",
   "username": "lReDragol",
   "repository_count": 45,
-  "total_bytes": 475722116,
+  "total_bytes": 476253542,
   "languages": [
     {
       "name": "HTML",
       "bytes": 428078049,
-      "percent": 89.98,
+      "percent": 89.88,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 34011291,
-      "percent": 7.15,
+      "bytes": 34194499,
+      "percent": 7.18,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
       "bytes": 8260717,
-      "percent": 1.74,
+      "percent": 1.73,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 1707892,
+      "bytes": 1708224,
       "percent": 0.36,
       "color": "#178600"
+    },
+    {
+      "name": "C++",
+      "bytes": 1574756,
+      "percent": 0.33,
+      "color": "#f34b7d"
     },
     {
       "name": "Rust",
       "bytes": 1445082,
       "percent": 0.3,
       "color": "#dea584"
-    },
-    {
-      "name": "C++",
-      "bytes": 1239841,
-      "percent": 0.26,
-      "color": "#f34b7d"
     },
     {
       "name": "Lua",
@@ -61,7 +61,7 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 95207,
+      "bytes": 106126,
       "percent": 0.02,
       "color": "#012456"
     },
@@ -78,16 +78,16 @@
       "color": "#264b99"
     },
     {
+      "name": "C",
+      "bytes": 15258,
+      "percent": 0.0,
+      "color": "#555555"
+    },
+    {
       "name": "TLA",
       "bytes": 14062,
       "percent": 0.0,
       "color": "#8b949e"
-    },
-    {
-      "name": "C",
-      "bytes": 13206,
-      "percent": 0.0,
-      "color": "#555555"
     },
     {
       "name": "Batchfile",
