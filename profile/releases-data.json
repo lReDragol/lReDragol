@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T09:59:57Z",
+  "generated_at": "2026-12-07T11:06:08Z",
   "username": "lReDragol",
   "scope": "Published releases and public release assets only",
   "totals": {
-    "downloads": 1765,
+    "downloads": 1770,
     "releases": 38,
     "assets": 89,
     "repositories": 10,
@@ -14,11 +14,20 @@
     {
       "name": "OnceHuman_Tools",
       "url": "https://github.com/lReDragol/OnceHuman_Tools",
-      "downloads": 1502,
+      "downloads": 1503,
       "releases": 8,
       "assets": 17,
       "latest_release": "v4.6",
       "latest_published_at": "2026-03-18T20:10:58Z"
+    },
+    {
+      "name": "ESCgram",
+      "url": "https://github.com/lReDragol/ESCgram",
+      "downloads": 101,
+      "releases": 17,
+      "assets": 50,
+      "latest_release": "v0.2.13",
+      "latest_published_at": "2026-03-11T08:55:15Z"
     },
     {
       "name": "Cheat-ShellShock-Live",
@@ -30,18 +39,9 @@
       "latest_published_at": "2025-02-12T17:10:04Z"
     },
     {
-      "name": "ESCgram",
-      "url": "https://github.com/lReDragol/ESCgram",
-      "downloads": 98,
-      "releases": 17,
-      "assets": 50,
-      "latest_release": "v0.2.13",
-      "latest_published_at": "2026-03-11T08:55:15Z"
-    },
-    {
       "name": "icarus-save-editor",
       "url": "https://github.com/lReDragol/icarus-save-editor",
-      "downloads": 34,
+      "downloads": 35,
       "releases": 2,
       "assets": 2,
       "latest_release": "v2026.03.24",
@@ -170,7 +170,7 @@
       "repository": "OnceHuman_Tools",
       "release": "V1",
       "name": "Once.Human.Photo.Changer.exe",
-      "downloads": 49,
+      "downloads": 50,
       "size": 31405553,
       "updated_at": "2024-08-10T22:37:03Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/V1/Once.Human.Photo.Changer.exe"
@@ -197,7 +197,7 @@
       "repository": "icarus-save-editor",
       "release": "v2026.03.24",
       "name": "icarus_save_editor.exe",
-      "downloads": 32,
+      "downloads": 33,
       "size": 49115416,
       "updated_at": "2026-03-24T19:03:00Z",
       "url": "https://github.com/lReDragol/icarus-save-editor/releases/download/v2026.03.24/icarus_save_editor.exe"
@@ -210,6 +210,15 @@
       "size": 16667571,
       "updated_at": "2026-06-07T15:42:26Z",
       "url": "https://github.com/lReDragol/piano-bot/releases/download/v1.0.0/PianoBot.exe"
+    },
+    {
+      "repository": "ESCgram",
+      "release": "v0.2.9",
+      "name": "ESCgram-linux.tar.gz",
+      "downloads": 7,
+      "size": 143422327,
+      "updated_at": "2026-03-09T00:28:14Z",
+      "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.2.9/ESCgram-linux.tar.gz"
     },
     {
       "repository": "Icon-Creator",
@@ -273,15 +282,6 @@
       "size": 27460020,
       "updated_at": "2026-03-17T05:09:16Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v4.5/OnceHumanCalcPortable_V2.5.exe"
-    },
-    {
-      "repository": "ESCgram",
-      "release": "v0.2.9",
-      "name": "ESCgram-linux.tar.gz",
-      "downloads": 4,
-      "size": 143422327,
-      "updated_at": "2026-03-09T00:28:14Z",
-      "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.2.9/ESCgram-linux.tar.gz"
     },
     {
       "repository": "ESCgram",
@@ -1269,6 +1269,10 @@
     {
       "date": "2026-12-06",
       "downloads": 1765
+    },
+    {
+      "date": "2026-12-07",
+      "downloads": 1770
     }
   ]
 }
