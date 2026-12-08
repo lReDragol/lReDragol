@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T11:06:08Z",
+  "generated_at": "2026-12-08T12:57:39Z",
   "username": "lReDragol",
   "scope": "Published releases and public release assets only",
   "totals": {
@@ -1272,6 +1272,10 @@
     },
     {
       "date": "2026-12-07",
+      "downloads": 1770
+    },
+    {
+      "date": "2026-12-08",
       "downloads": 1770
     }
   ]
