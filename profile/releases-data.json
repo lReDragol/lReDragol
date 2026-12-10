@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T14:22:26Z",
+  "generated_at": "2026-12-10T16:27:49Z",
   "username": "lReDragol",
   "scope": "Published releases and public release assets only",
   "totals": {
-    "downloads": 1770,
+    "downloads": 1775,
     "releases": 38,
     "assets": 89,
     "repositories": 10,
@@ -14,7 +14,7 @@
     {
       "name": "OnceHuman_Tools",
       "url": "https://github.com/lReDragol/OnceHuman_Tools",
-      "downloads": 1503,
+      "downloads": 1506,
       "releases": 8,
       "assets": 17,
       "latest_release": "v4.6",
@@ -50,7 +50,7 @@
     {
       "name": "Icon-Creator",
       "url": "https://github.com/lReDragol/Icon-Creator",
-      "downloads": 13,
+      "downloads": 14,
       "releases": 2,
       "assets": 2,
       "latest_release": "Icons",
@@ -59,7 +59,7 @@
     {
       "name": "piano-bot",
       "url": "https://github.com/lReDragol/piano-bot",
-      "downloads": 8,
+      "downloads": 9,
       "releases": 1,
       "assets": 1,
       "latest_release": "v1.0.0",
@@ -107,7 +107,7 @@
       "repository": "OnceHuman_Tools",
       "release": "v0.3",
       "name": "v0.3.Once.Human.Photo.Changer.exe",
-      "downloads": 725,
+      "downloads": 727,
       "size": 67888159,
       "updated_at": "2024-08-26T23:27:46Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v0.3/v0.3.Once.Human.Photo.Changer.exe"
@@ -161,7 +161,7 @@
       "repository": "OnceHuman_Tools",
       "release": "v4.6",
       "name": "OnceHumanTools_V4.6.exe",
-      "downloads": 57,
+      "downloads": 58,
       "size": 126086601,
       "updated_at": "2026-03-18T20:10:58Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v4.6/OnceHumanTools_V4.6.exe"
@@ -206,7 +206,7 @@
       "repository": "piano-bot",
       "release": "v1.0.0",
       "name": "PianoBot.exe",
-      "downloads": 8,
+      "downloads": 9,
       "size": 16667571,
       "updated_at": "2026-06-07T15:42:26Z",
       "url": "https://github.com/lReDragol/piano-bot/releases/download/v1.0.0/PianoBot.exe"
@@ -228,6 +228,15 @@
       "size": 6743770,
       "updated_at": "2025-03-06T14:16:22Z",
       "url": "https://github.com/lReDragol/Icon-Creator/releases/download/Icons/Icons.zip"
+    },
+    {
+      "repository": "Icon-Creator",
+      "release": "v1",
+      "name": "main.exe",
+      "downloads": 7,
+      "size": 66186269,
+      "updated_at": "2025-02-27T18:16:01Z",
+      "url": "https://github.com/lReDragol/Icon-Creator/releases/download/v1/main.exe"
     },
     {
       "repository": "OnceHuman_Tools",
@@ -255,15 +264,6 @@
       "size": 70842547,
       "updated_at": "2026-03-07T01:00:19Z",
       "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.2.6/ESCgram-Setup.exe"
-    },
-    {
-      "repository": "Icon-Creator",
-      "release": "v1",
-      "name": "main.exe",
-      "downloads": 6,
-      "size": 66186269,
-      "updated_at": "2025-02-27T18:16:01Z",
-      "url": "https://github.com/lReDragol/Icon-Creator/releases/download/v1/main.exe"
     },
     {
       "repository": "ESCgram",
@@ -1281,6 +1281,10 @@
     {
       "date": "2026-12-09",
       "downloads": 1770
+    },
+    {
+      "date": "2026-12-10",
+      "downloads": 1775
     }
   ]
 }
