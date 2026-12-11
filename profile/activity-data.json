@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T16:22:59Z",
+  "generated_at": "2026-12-11T17:39:50Z",
   "username": "lReDragol",
   "title": "lReDragol (Drago)",
   "joined_text": "Joined GitHub 3 years ago",
   "timezone": "UTC+03:00",
   "period": {
-    "start": "2025-12-11",
-    "end": "2026-12-10",
+    "start": "2025-12-12",
+    "end": "2026-12-11",
     "days": 365
   },
   "scope": {
@@ -16,19 +16,10 @@
     "privacy": "Public repository names are included; private repository names are replaced with opaque labels"
   },
   "repository_counts": {
-    "public": 28,
+    "public": 29,
     "private": 22
   },
   "days": [
-    {
-      "date": "2025-12-11",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0,
-      "changed": 0,
-      "merges": 0,
-      "repositories": []
-    },
     {
       "date": "2025-12-12",
       "commits": 0,
@@ -6257,9 +6248,9 @@
     {
       "date": "2026-11-10",
       "commits": 104,
-      "additions": 154700,
-      "deletions": 331327,
-      "changed": 486027,
+      "additions": 69816,
+      "deletions": 331239,
+      "changed": 401055,
       "merges": 3,
       "repositories": [
         {
@@ -6268,9 +6259,9 @@
           "url": null,
           "private": true,
           "commits": 49,
-          "additions": 143659,
-          "deletions": 330003,
-          "changed": 473662,
+          "additions": 58775,
+          "deletions": 329915,
+          "changed": 388690,
           "merges": 3
         },
         {
@@ -7181,6 +7172,27 @@
           "additions": 4136,
           "deletions": 858,
           "changed": 4994,
+          "merges": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "commits": 2,
+      "additions": 1749,
+      "deletions": 25,
+      "changed": 1774,
+      "merges": 0,
+      "repositories": [
+        {
+          "id": "private-1d7ddf64",
+          "name": "Private repository 1D7DDF64",
+          "url": null,
+          "private": true,
+          "commits": 2,
+          "additions": 1749,
+          "deletions": 25,
+          "changed": 1774,
           "merges": 0
         }
       ]

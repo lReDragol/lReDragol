@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T16:27:49Z",
+  "generated_at": "2026-12-11T17:43:52Z",
   "username": "lReDragol",
   "scope": "Published releases and public release assets only",
   "totals": {
-    "downloads": 1775,
+    "downloads": 1784,
     "releases": 38,
     "assets": 89,
     "repositories": 10,
@@ -14,7 +14,7 @@
     {
       "name": "OnceHuman_Tools",
       "url": "https://github.com/lReDragol/OnceHuman_Tools",
-      "downloads": 1506,
+      "downloads": 1508,
       "releases": 8,
       "assets": 17,
       "latest_release": "v4.6",
@@ -23,7 +23,7 @@
     {
       "name": "ESCgram",
       "url": "https://github.com/lReDragol/ESCgram",
-      "downloads": 101,
+      "downloads": 108,
       "releases": 17,
       "assets": 50,
       "latest_release": "v0.2.13",
@@ -161,7 +161,7 @@
       "repository": "OnceHuman_Tools",
       "release": "v4.6",
       "name": "OnceHumanTools_V4.6.exe",
-      "downloads": 58,
+      "downloads": 59,
       "size": 126086601,
       "updated_at": "2026-03-18T20:10:58Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v4.6/OnceHumanTools_V4.6.exe"
@@ -188,7 +188,7 @@
       "repository": "OnceHuman_Tools",
       "release": "v4.6",
       "name": "OnceHumanCalcPortable_V2.8.exe",
-      "downloads": 34,
+      "downloads": 35,
       "size": 29883040,
       "updated_at": "2026-03-19T11:54:19Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v4.6/OnceHumanCalcPortable_V2.8.exe"
@@ -201,6 +201,15 @@
       "size": 49115416,
       "updated_at": "2026-03-24T19:03:00Z",
       "url": "https://github.com/lReDragol/icarus-save-editor/releases/download/v2026.03.24/icarus_save_editor.exe"
+    },
+    {
+      "repository": "ESCgram",
+      "release": "v0.2.6",
+      "name": "ESCgram-linux.tar.gz",
+      "downloads": 11,
+      "size": 143363634,
+      "updated_at": "2026-03-07T00:58:11Z",
+      "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.2.6/ESCgram-linux.tar.gz"
     },
     {
       "repository": "piano-bot",
@@ -282,15 +291,6 @@
       "size": 27460020,
       "updated_at": "2026-03-17T05:09:16Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v4.5/OnceHumanCalcPortable_V2.5.exe"
-    },
-    {
-      "repository": "ESCgram",
-      "release": "v0.2.6",
-      "name": "ESCgram-linux.tar.gz",
-      "downloads": 4,
-      "size": 143363634,
-      "updated_at": "2026-03-07T00:58:11Z",
-      "url": "https://github.com/lReDragol/ESCgram/releases/download/v0.2.6/ESCgram-linux.tar.gz"
     },
     {
       "repository": "ESCgram",
@@ -1285,6 +1285,10 @@
     {
       "date": "2026-12-10",
       "downloads": 1775
+    },
+    {
+      "date": "2026-12-11",
+      "downloads": 1784
     }
   ]
 }
