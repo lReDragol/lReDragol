@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T16:34:30Z",
+  "generated_at": "2026-12-13T15:38:17Z",
   "username": "lReDragol",
   "scope": "Published releases and public release assets only",
   "totals": {
-    "downloads": 1785,
+    "downloads": 1786,
     "releases": 38,
     "assets": 89,
     "repositories": 10,
@@ -14,7 +14,7 @@
     {
       "name": "OnceHuman_Tools",
       "url": "https://github.com/lReDragol/OnceHuman_Tools",
-      "downloads": 1508,
+      "downloads": 1509,
       "releases": 8,
       "assets": 17,
       "latest_release": "v4.6",
@@ -161,7 +161,7 @@
       "repository": "OnceHuman_Tools",
       "release": "v4.6",
       "name": "OnceHumanTools_V4.6.exe",
-      "downloads": 59,
+      "downloads": 60,
       "size": 126086601,
       "updated_at": "2026-03-18T20:10:58Z",
       "url": "https://github.com/lReDragol/OnceHuman_Tools/releases/download/v4.6/OnceHumanTools_V4.6.exe"
@@ -1293,6 +1293,10 @@
     {
       "date": "2026-12-12",
       "downloads": 1785
+    },
+    {
+      "date": "2026-12-13",
+      "downloads": 1786
     }
   ]
 }
