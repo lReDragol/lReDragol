@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T15:33:10Z",
+  "generated_at": "2026-12-14T16:53:18Z",
   "username": "lReDragol",
   "title": "lReDragol (Drago)",
   "joined_text": "Joined GitHub 3 years ago",
   "timezone": "UTC+03:00",
   "period": {
-    "start": "2025-12-14",
-    "end": "2026-12-13",
+    "start": "2025-12-15",
+    "end": "2026-12-14",
     "days": 365
   },
   "scope": {
@@ -20,15 +20,6 @@
     "private": 22
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0,
-      "changed": 0,
-      "merges": 0,
-      "repositories": []
-    },
     {
       "date": "2025-12-15",
       "commits": 0,
@@ -6230,9 +6221,9 @@
     {
       "date": "2026-11-10",
       "commits": 104,
-      "additions": 154700,
-      "deletions": 331327,
-      "changed": 486027,
+      "additions": 69816,
+      "deletions": 331239,
+      "changed": 401055,
       "merges": 3,
       "repositories": [
         {
@@ -6241,9 +6232,9 @@
           "url": null,
           "private": true,
           "commits": 49,
-          "additions": 143659,
-          "deletions": 330003,
-          "changed": 473662,
+          "additions": 58775,
+          "deletions": 329915,
+          "changed": 388690,
           "merges": 3
         },
         {
@@ -7202,10 +7193,10 @@
     },
     {
       "date": "2026-12-13",
-      "commits": 35,
-      "additions": 54367,
-      "deletions": 2201,
-      "changed": 56568,
+      "commits": 45,
+      "additions": 67983,
+      "deletions": 2399,
+      "changed": 70382,
       "merges": 0,
       "repositories": [
         {
@@ -7213,10 +7204,31 @@
           "name": "Private repository 1D7DDF64",
           "url": null,
           "private": true,
-          "commits": 35,
-          "additions": 54367,
-          "deletions": 2201,
-          "changed": 56568,
+          "commits": 45,
+          "additions": 67983,
+          "deletions": 2399,
+          "changed": 70382,
+          "merges": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "commits": 64,
+      "additions": 100725,
+      "deletions": 4405,
+      "changed": 105130,
+      "merges": 0,
+      "repositories": [
+        {
+          "id": "private-1d7ddf64",
+          "name": "Private repository 1D7DDF64",
+          "url": null,
+          "private": true,
+          "commits": 64,
+          "additions": 100725,
+          "deletions": 4405,
+          "changed": 105130,
           "merges": 0
         }
       ]

@@ -1,37 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T15:38:54Z",
+  "generated_at": "2026-12-14T16:59:17Z",
   "username": "lReDragol",
   "repository_count": 45,
-  "total_bytes": 478010977,
+  "total_bytes": 480745690,
   "languages": [
     {
       "name": "HTML",
       "bytes": 428078049,
-      "percent": 89.55,
+      "percent": 89.04,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 34690656,
-      "percent": 7.26,
+      "bytes": 35598913,
+      "percent": 7.4,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "bytes": 8260717,
+      "bytes": 8305489,
       "percent": 1.73,
       "color": "#f1e05a"
     },
     {
       "name": "C++",
-      "bytes": 2797898,
-      "percent": 0.59,
+      "bytes": 4516466,
+      "percent": 0.94,
       "color": "#f34b7d"
     },
     {
       "name": "C#",
-      "bytes": 1708647,
+      "bytes": 1708698,
       "percent": 0.36,
       "color": "#178600"
     },
@@ -54,16 +54,16 @@
       "color": "#b07219"
     },
     {
-      "name": "CSS",
-      "bytes": 158634,
-      "percent": 0.03,
-      "color": "#563d7c"
+      "name": "PowerShell",
+      "bytes": 186849,
+      "percent": 0.04,
+      "color": "#012456"
     },
     {
-      "name": "PowerShell",
-      "bytes": 142675,
-      "percent": 0.03,
-      "color": "#012456"
+      "name": "CSS",
+      "bytes": 171948,
+      "percent": 0.04,
+      "color": "#563d7c"
     },
     {
       "name": "Cuda",
@@ -79,13 +79,19 @@
     },
     {
       "name": "C",
-      "bytes": 16422,
+      "bytes": 16766,
       "percent": 0.0,
       "color": "#555555"
     },
     {
       "name": "TLA",
       "bytes": 14062,
+      "percent": 0.0,
+      "color": "#8b949e"
+    },
+    {
+      "name": "HLSL",
+      "bytes": 11918,
       "percent": 0.0,
       "color": "#8b949e"
     },
@@ -98,12 +104,6 @@
     {
       "name": "CMake",
       "bytes": 8240,
-      "percent": 0.0,
-      "color": "#8b949e"
-    },
-    {
-      "name": "HLSL",
-      "bytes": 6685,
       "percent": 0.0,
       "color": "#8b949e"
     },
