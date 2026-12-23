@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T08:33:11Z",
+  "generated_at": "2026-12-23T08:25:58Z",
   "username": "lReDragol",
   "repository_count": 45,
-  "total_bytes": 485046196,
+  "total_bytes": 485492766,
   "languages": [
     {
       "name": "HTML",
-      "bytes": 428133263,
-      "percent": 88.27,
+      "bytes": 428140560,
+      "percent": 88.19,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 36261924,
-      "percent": 7.48,
+      "bytes": 36266478,
+      "percent": 7.47,
       "color": "#3572A5"
     },
     {
@@ -25,13 +25,13 @@
     },
     {
       "name": "C++",
-      "bytes": 7753059,
-      "percent": 1.6,
+      "bytes": 8185581,
+      "percent": 1.69,
       "color": "#f34b7d"
     },
     {
       "name": "C#",
-      "bytes": 1709157,
+      "bytes": 1709176,
       "percent": 0.35,
       "color": "#178600"
     },
@@ -49,7 +49,7 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 288285,
+      "bytes": 290463,
       "percent": 0.06,
       "color": "#012456"
     },
