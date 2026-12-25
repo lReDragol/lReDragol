@@ -26,10 +26,10 @@
     <text x="67.5" y="20" text-anchor="middle" fill="#24292f" font-size="12" font-weight="700">Repositories</text>
     <circle cx="67.5" cy="48" r="18" fill="#3fb950" opacity="0.16"/>
     <path d="M60 39h15v8c0 8-4 13-7.5 13S60 55 60 47z M60 42h-5v4c0 4 2 6 6 7 M75 42h5v4c0 4-2 6-6 7 M64 64h7 M61 68h13" fill="none" stroke="#3fb950" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="67.5" y="84" text-anchor="middle" fill="#24292f" font-size="15" font-weight="800">51</text>
-    <text x="67.5" y="98" text-anchor="middle" fill="#57606a" font-size="8.5">29 public + 22 private</text>
+    <text x="67.5" y="84" text-anchor="middle" fill="#24292f" font-size="15" font-weight="800">52</text>
+    <text x="67.5" y="98" text-anchor="middle" fill="#57606a" font-size="8.5">30 public + 22 private</text>
     <rect x="17" y="106" width="101" height="3" rx="1.5" fill="#d8dee4"/>
-    <rect x="17" y="106" width="51.5" height="3" rx="1.5" fill="#3fb950"/>
+    <rect x="17" y="106" width="52.5" height="3" rx="1.5" fill="#3fb950"/>
   </g>
   <g transform="translate(440,8)">
     <rect width="135" height="116" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
