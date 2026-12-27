@@ -1,45 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T08:14:38Z",
+  "generated_at": "2026-12-27T08:17:26Z",
   "username": "lReDragol",
   "repository_count": 45,
-  "total_bytes": 486353088,
+  "total_bytes": 492202695,
   "languages": [
     {
       "name": "HTML",
       "bytes": 428143975,
-      "percent": 88.03,
+      "percent": 86.99,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 36500576,
-      "percent": 7.5,
+      "bytes": 37722696,
+      "percent": 7.66,
       "color": "#3572A5"
     },
     {
       "name": "C++",
-      "bytes": 8791159,
-      "percent": 1.81,
+      "bytes": 13289321,
+      "percent": 2.7,
       "color": "#f34b7d"
     },
     {
       "name": "JavaScript",
-      "bytes": 8503345,
-      "percent": 1.75,
+      "bytes": 8504177,
+      "percent": 1.73,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 1709176,
+      "bytes": 1709260,
       "percent": 0.35,
       "color": "#178600"
     },
     {
       "name": "Rust",
       "bytes": 1445082,
-      "percent": 0.3,
+      "percent": 0.29,
       "color": "#dea584"
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 399752,
+      "percent": 0.08,
+      "color": "#012456"
     },
     {
       "name": "Lua",
@@ -48,15 +54,9 @@
       "color": "#000080"
     },
     {
-      "name": "PowerShell",
-      "bytes": 294511,
-      "percent": 0.06,
-      "color": "#012456"
-    },
-    {
       "name": "CSS",
       "bytes": 220792,
-      "percent": 0.05,
+      "percent": 0.04,
       "color": "#563d7c"
     },
     {
@@ -64,6 +64,12 @@
       "bytes": 205721,
       "percent": 0.04,
       "color": "#b07219"
+    },
+    {
+      "name": "C",
+      "bytes": 44509,
+      "percent": 0.01,
+      "color": "#555555"
     },
     {
       "name": "Cuda",
@@ -78,26 +84,20 @@
       "color": "#264b99"
     },
     {
-      "name": "C",
-      "bytes": 27042,
-      "percent": 0.01,
-      "color": "#555555"
-    },
-    {
       "name": "TLA",
       "bytes": 14062,
       "percent": 0.0,
       "color": "#8b949e"
     },
     {
-      "name": "HLSL",
-      "bytes": 11918,
+      "name": "Batchfile",
+      "bytes": 13112,
       "percent": 0.0,
       "color": "#8b949e"
     },
     {
-      "name": "Batchfile",
-      "bytes": 11653,
+      "name": "HLSL",
+      "bytes": 11918,
       "percent": 0.0,
       "color": "#8b949e"
     },
@@ -112,6 +112,12 @@
       "bytes": 6628,
       "percent": 0.0,
       "color": "#89e051"
+    },
+    {
+      "name": "GLSL",
+      "bytes": 4242,
+      "percent": 0.0,
+      "color": "#8b949e"
     },
     {
       "name": "SystemVerilog",
