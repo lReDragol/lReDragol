@@ -1,50 +1,50 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T08:17:26Z",
+  "generated_at": "2026-12-28T09:27:34Z",
   "username": "lReDragol",
   "repository_count": 45,
-  "total_bytes": 492202695,
+  "total_bytes": 496721272,
   "languages": [
     {
       "name": "HTML",
-      "bytes": 428143975,
-      "percent": 86.99,
+      "bytes": 428186570,
+      "percent": 86.2,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 37722696,
-      "percent": 7.66,
+      "bytes": 38322788,
+      "percent": 7.72,
       "color": "#3572A5"
     },
     {
       "name": "C++",
-      "bytes": 13289321,
-      "percent": 2.7,
+      "bytes": 17011767,
+      "percent": 3.42,
       "color": "#f34b7d"
     },
     {
       "name": "JavaScript",
       "bytes": 8504177,
-      "percent": 1.73,
+      "percent": 1.71,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 1709260,
-      "percent": 0.35,
+      "bytes": 1709639,
+      "percent": 0.34,
       "color": "#178600"
     },
     {
       "name": "Rust",
-      "bytes": 1445082,
+      "bytes": 1460976,
       "percent": 0.29,
       "color": "#dea584"
     },
     {
       "name": "PowerShell",
-      "bytes": 399752,
-      "percent": 0.08,
+      "bytes": 473309,
+      "percent": 0.1,
       "color": "#012456"
     },
     {
@@ -66,8 +66,14 @@
       "color": "#b07219"
     },
     {
+      "name": "HLSL",
+      "bytes": 71876,
+      "percent": 0.01,
+      "color": "#8b949e"
+    },
+    {
       "name": "C",
-      "bytes": 44509,
+      "bytes": 45548,
       "percent": 0.01,
       "color": "#555555"
     },
@@ -91,13 +97,7 @@
     },
     {
       "name": "Batchfile",
-      "bytes": 13112,
-      "percent": 0.0,
-      "color": "#8b949e"
-    },
-    {
-      "name": "HLSL",
-      "bytes": 11918,
+      "bytes": 13222,
       "percent": 0.0,
       "color": "#8b949e"
     },
@@ -108,16 +108,16 @@
       "color": "#8b949e"
     },
     {
+      "name": "GLSL",
+      "bytes": 6749,
+      "percent": 0.0,
+      "color": "#8b949e"
+    },
+    {
       "name": "Shell",
       "bytes": 6628,
       "percent": 0.0,
       "color": "#89e051"
-    },
-    {
-      "name": "GLSL",
-      "bytes": 4242,
-      "percent": 0.0,
-      "color": "#8b949e"
     },
     {
       "name": "SystemVerilog",
