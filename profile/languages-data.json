@@ -1,37 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T09:13:37Z",
+  "generated_at": "2026-12-30T09:04:49Z",
   "username": "lReDragol",
   "repository_count": 45,
-  "total_bytes": 499213513,
+  "total_bytes": 504324473,
   "languages": [
     {
       "name": "HTML",
       "bytes": 428186570,
-      "percent": 85.77,
+      "percent": 84.9,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 38681174,
-      "percent": 7.75,
+      "bytes": 39338453,
+      "percent": 7.8,
       "color": "#3572A5"
     },
     {
       "name": "C++",
-      "bytes": 19144010,
-      "percent": 3.83,
+      "bytes": 23576252,
+      "percent": 4.67,
       "color": "#f34b7d"
     },
     {
       "name": "JavaScript",
       "bytes": 8504177,
-      "percent": 1.7,
+      "percent": 1.69,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 1709639,
+      "bytes": 1709740,
       "percent": 0.34,
       "color": "#178600"
     },
@@ -43,7 +43,7 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 477119,
+      "bytes": 479718,
       "percent": 0.1,
       "color": "#012456"
     },
@@ -67,8 +67,8 @@
     },
     {
       "name": "HLSL",
-      "bytes": 71876,
-      "percent": 0.01,
+      "bytes": 90615,
+      "percent": 0.02,
       "color": "#8b949e"
     },
     {
