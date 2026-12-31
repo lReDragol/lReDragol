@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T09:04:18Z",
+  "generated_at": "2026-12-31T09:02:10Z",
   "username": "lReDragol",
   "scope": "Published releases and public release assets only",
   "totals": {
-    "downloads": 1799,
+    "downloads": 1800,
     "releases": 38,
     "assets": 89,
     "repositories": 10,
@@ -41,7 +41,7 @@
     {
       "name": "icarus-save-editor",
       "url": "https://github.com/lReDragol/icarus-save-editor",
-      "downloads": 40,
+      "downloads": 41,
       "releases": 2,
       "assets": 2,
       "latest_release": "v2026.03.24",
@@ -188,7 +188,7 @@
       "repository": "icarus-save-editor",
       "release": "v2026.03.24",
       "name": "icarus_save_editor.exe",
-      "downloads": 37,
+      "downloads": 38,
       "size": 49115416,
       "updated_at": "2026-03-24T19:03:00Z",
       "url": "https://github.com/lReDragol/icarus-save-editor/releases/download/v2026.03.24/icarus_save_editor.exe"
@@ -1361,6 +1361,10 @@
     {
       "date": "2026-12-30",
       "downloads": 1799
+    },
+    {
+      "date": "2026-12-31",
+      "downloads": 1800
     }
   ]
 }
