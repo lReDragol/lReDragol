@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T09:02:10Z",
+  "generated_at": "2027-01-01T09:23:45Z",
   "username": "lReDragol",
   "scope": "Published releases and public release assets only",
   "totals": {
-    "downloads": 1800,
-    "releases": 38,
-    "assets": 89,
+    "downloads": 1810,
+    "releases": 39,
+    "assets": 91,
     "repositories": 10,
-    "repositories_with_downloads": 9
+    "repositories_with_downloads": 10
   },
   "repositories": [
     {
@@ -66,6 +66,15 @@
       "latest_published_at": "2026-06-07T15:42:27Z"
     },
     {
+      "name": "waven-custom",
+      "url": "https://github.com/lReDragol/waven-custom",
+      "downloads": 10,
+      "releases": 5,
+      "assets": 10,
+      "latest_release": "v3.0.0",
+      "latest_published_at": "2026-12-31T20:12:39Z"
+    },
+    {
       "name": "thaumometer-storage-scan",
       "url": "https://github.com/lReDragol/thaumometer-storage-scan",
       "downloads": 9,
@@ -91,15 +100,6 @@
       "assets": 1,
       "latest_release": "#FIX",
       "latest_published_at": "2024-04-23T19:53:18Z"
-    },
-    {
-      "name": "waven-custom",
-      "url": "https://github.com/lReDragol/waven-custom",
-      "downloads": 0,
-      "releases": 4,
-      "assets": 8,
-      "latest_release": "v2.1.0",
-      "latest_published_at": "2026-10-03T23:40:21Z"
     }
   ],
   "assets": [
@@ -836,7 +836,7 @@
       "repository": "waven-custom",
       "release": "v2.0.0",
       "name": "WavenCustom-Portable-2.0.0-x64.zip",
-      "downloads": 0,
+      "downloads": 1,
       "size": 70553754,
       "updated_at": "2026-10-03T22:19:19Z",
       "url": "https://github.com/lReDragol/waven-custom/releases/download/v2.0.0/WavenCustom-Portable-2.0.0-x64.zip"
@@ -845,7 +845,7 @@
       "repository": "waven-custom",
       "release": "v2.0.1",
       "name": "WavenCustom-Portable-2.0.1-x64.zip",
-      "downloads": 0,
+      "downloads": 1,
       "size": 70559722,
       "updated_at": "2026-10-03T22:41:46Z",
       "url": "https://github.com/lReDragol/waven-custom/releases/download/v2.0.1/WavenCustom-Portable-2.0.1-x64.zip"
@@ -854,7 +854,7 @@
       "repository": "waven-custom",
       "release": "v2.0.2",
       "name": "WavenCustom-Portable-2.0.2-x64.zip",
-      "downloads": 0,
+      "downloads": 1,
       "size": 70570190,
       "updated_at": "2026-10-03T23:06:48Z",
       "url": "https://github.com/lReDragol/waven-custom/releases/download/v2.0.2/WavenCustom-Portable-2.0.2-x64.zip"
@@ -863,16 +863,25 @@
       "repository": "waven-custom",
       "release": "v2.1.0",
       "name": "WavenCustom-Portable-2.1.0-x64.zip",
-      "downloads": 0,
+      "downloads": 1,
       "size": 70581232,
       "updated_at": "2026-10-03T23:40:19Z",
       "url": "https://github.com/lReDragol/waven-custom/releases/download/v2.1.0/WavenCustom-Portable-2.1.0-x64.zip"
     },
     {
       "repository": "waven-custom",
+      "release": "v3.0.0",
+      "name": "WavenCustom-Portable-3.0.0-x64.zip",
+      "downloads": 1,
+      "size": 4677365,
+      "updated_at": "2026-12-31T20:12:37Z",
+      "url": "https://github.com/lReDragol/waven-custom/releases/download/v3.0.0/WavenCustom-Portable-3.0.0-x64.zip"
+    },
+    {
+      "repository": "waven-custom",
       "release": "v2.0.0",
       "name": "WavenCustom-Setup-2.0.0-x64.exe",
-      "downloads": 0,
+      "downloads": 1,
       "size": 72329357,
       "updated_at": "2026-10-03T22:19:18Z",
       "url": "https://github.com/lReDragol/waven-custom/releases/download/v2.0.0/WavenCustom-Setup-2.0.0-x64.exe"
@@ -881,7 +890,7 @@
       "repository": "waven-custom",
       "release": "v2.0.1",
       "name": "WavenCustom-Setup-2.0.1-x64.exe",
-      "downloads": 0,
+      "downloads": 1,
       "size": 72336012,
       "updated_at": "2026-10-03T22:41:47Z",
       "url": "https://github.com/lReDragol/waven-custom/releases/download/v2.0.1/WavenCustom-Setup-2.0.1-x64.exe"
@@ -890,7 +899,7 @@
       "repository": "waven-custom",
       "release": "v2.0.2",
       "name": "WavenCustom-Setup-2.0.2-x64.exe",
-      "downloads": 0,
+      "downloads": 1,
       "size": 72346501,
       "updated_at": "2026-10-03T23:06:48Z",
       "url": "https://github.com/lReDragol/waven-custom/releases/download/v2.0.2/WavenCustom-Setup-2.0.2-x64.exe"
@@ -899,10 +908,19 @@
       "repository": "waven-custom",
       "release": "v2.1.0",
       "name": "WavenCustom-Setup-2.1.0-x64.exe",
-      "downloads": 0,
+      "downloads": 1,
       "size": 72356573,
       "updated_at": "2026-10-03T23:40:20Z",
       "url": "https://github.com/lReDragol/waven-custom/releases/download/v2.1.0/WavenCustom-Setup-2.1.0-x64.exe"
+    },
+    {
+      "repository": "waven-custom",
+      "release": "v3.0.0",
+      "name": "WavenCustom-Setup-3.0.0-x64.exe",
+      "downloads": 1,
+      "size": 5280194,
+      "updated_at": "2026-12-31T20:12:38Z",
+      "url": "https://github.com/lReDragol/waven-custom/releases/download/v3.0.0/WavenCustom-Setup-3.0.0-x64.exe"
     }
   ],
   "history": [
@@ -1365,6 +1383,10 @@
     {
       "date": "2026-12-31",
       "downloads": 1800
+    },
+    {
+      "date": "2027-01-01",
+      "downloads": 1810
     }
   ]
 }

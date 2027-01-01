@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T09:02:35Z",
+  "generated_at": "2027-01-01T09:24:10Z",
   "username": "lReDragol",
   "repository_count": 45,
-  "total_bytes": 504434805,
+  "total_bytes": 504430721,
   "languages": [
     {
       "name": "HTML",
       "bytes": 428186570,
-      "percent": 84.88,
+      "percent": 84.89,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 39399980,
-      "percent": 7.81,
+      "bytes": 39258311,
+      "percent": 7.78,
       "color": "#3572A5"
     },
     {
@@ -37,13 +37,13 @@
     },
     {
       "name": "Rust",
-      "bytes": 1460976,
-      "percent": 0.29,
+      "bytes": 1599547,
+      "percent": 0.32,
       "color": "#dea584"
     },
     {
       "name": "PowerShell",
-      "bytes": 479718,
+      "bytes": 480382,
       "percent": 0.1,
       "color": "#012456"
     },
@@ -85,7 +85,7 @@
     },
     {
       "name": "Inno Setup",
-      "bytes": 27587,
+      "bytes": 25937,
       "percent": 0.01,
       "color": "#264b99"
     },
