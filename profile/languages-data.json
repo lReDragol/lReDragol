@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T09:24:10Z",
+  "generated_at": "2027-01-02T08:53:32Z",
   "username": "lReDragol",
   "repository_count": 45,
-  "total_bytes": 504430721,
+  "total_bytes": 507251728,
   "languages": [
     {
       "name": "HTML",
-      "bytes": 428186570,
-      "percent": 84.89,
+      "bytes": 428233970,
+      "percent": 84.42,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 39258311,
+      "bytes": 39444281,
       "percent": 7.78,
       "color": "#3572A5"
     },
     {
       "name": "C++",
-      "bytes": 23620734,
-      "percent": 4.68,
+      "bytes": 26125991,
+      "percent": 5.15,
       "color": "#f34b7d"
     },
     {
       "name": "JavaScript",
       "bytes": 8504177,
-      "percent": 1.69,
+      "percent": 1.68,
       "color": "#f1e05a"
     },
     {
@@ -37,20 +37,20 @@
     },
     {
       "name": "Rust",
-      "bytes": 1599547,
+      "bytes": 1606363,
       "percent": 0.32,
       "color": "#dea584"
     },
     {
       "name": "PowerShell",
-      "bytes": 480382,
+      "bytes": 493328,
       "percent": 0.1,
       "color": "#012456"
     },
     {
       "name": "Lua",
       "bytes": 379169,
-      "percent": 0.08,
+      "percent": 0.07,
       "color": "#000080"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "name": "HLSL",
-      "bytes": 94938,
-      "percent": 0.02,
+      "bytes": 157556,
+      "percent": 0.03,
       "color": "#8b949e"
     },
     {
